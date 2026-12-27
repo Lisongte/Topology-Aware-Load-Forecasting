@@ -7,3 +7,14 @@
 !/controls.py
 !/report.py
 !/verify.py
+!/docs/
+!/docs/report.pdf
+!/docs/figures/
+!/docs/figures/topology_schematic.png
+!/docs/figures/overview.png
+!/docs/figures/framework.png
+!/docs/figures/architecture.png
+!/docs/figures/split.png
+!/docs/figures/tree.png
+!/docs/figures/profiles.png
+!/docs/figures/ablation.png
